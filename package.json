@@ -1,0 +1,7 @@
+{
+  "name": "dentalsquare-lead-relay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dental Square — All-on-4 & dental implants landing page with serverless lead relay",
+  "engines": { "node": ">=18" }
+}
