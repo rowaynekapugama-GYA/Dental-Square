@@ -2,7 +2,9 @@
 
 A single-file liquid-glass landing page for Dental Square's All-on-4 / dental implant
 offer, featuring Dr Karim Habib, real before/after results, the free consultation,
-and the early-release-of-super / payment-plan ("no out-of-pocket") angle.
+and a flexible payment-plans angle (payment plans + early release of super, discussed
+at the free consult). The earlier "no out-of-pocket" claim has been removed at the
+practice's request.
 
 Desktop = vertical scroll with a side progress nav. Mobile = horizontal swipe deck
 with a bottom dock. The form posts to a small Vercel serverless function that emails
@@ -32,7 +34,7 @@ each lead to the practice.
 | `ds-logo.png` | Original Dental Square logo (kept for reference). |
 | `supercare.webp` | SuperCare (early release of super) logo, used in the Payment section. |
 | `karim.webp` | Dr Karim Habib headshot. |
-| `ba-1…4.webp`, `ba-after.webp` | Before/after & result photos (Results + Instagram). |
+| `ba-1…4.webp`, `ba-after.webp` | Updated July 2026 photo set supplied by Dr Karim (replaces the old-signature versions). ba-1 man full-face B/A, ba-2 close-up B/A, ba-3 woman full-face B/A, ba-4 zirconia prosthesis, ba-after IG teaser crop. |
 | `dia-lower / dia-upper / dia-labeled.webp` | All-on-4 explainer diagrams. |
 | `pros-1…3.webp` | Zirconia full-arch prosthesis photos (The journey). |
 
@@ -42,7 +44,7 @@ each lead to the practice.
 - [ ] **Opening hours** — not shown (they weren't on the source page). Add to the footer if wanted.
 
 ## Notes & compliance
-- **"No out-of-pocket"** refers to *financing* treatment (via early release of super or a payment plan) with nothing to pay upfront — not to treatment being free of charge. The hero asterisk and the footer/Payment disclaimers make this explicit, plus eligibility/approval and "consultation required" caveats, to stay AHPRA-friendly. Review with the practice before going live.
+- **Payment messaging** now positions payment plans and early release of super as options *discussed at the free consultation*, with eligibility/approval and "consultation required" caveats throughout — no "no out-of-pocket" or "nothing upfront" claims remain, which is the safer AHPRA position.
 - **All-on-4®** is noted as a registered trademark of Nobel Biocare.
 - The page is set to `noindex` while in review — remove the robots meta tag in `<head>` when you're ready for it to be indexed.
 - Content & images are sourced from dentalsquare.com.au and the practice's supplied assets.
